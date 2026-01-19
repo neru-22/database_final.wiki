@@ -1,1 +1,1 @@
-![alt](url)<img width="859" height="604" alt="スクリーンショット 2026-01-13 120450" src="https://github.com/user-attachments/assets/0c9a2af7-d0c6-46b0-97cd-8b657af66769" />
+<img width="1212" height="462" alt="ER図" src="https://github.com/user-attachments/assets/bbc9f09c-bae8-4a65-8ff8-2efde975f90b" />
